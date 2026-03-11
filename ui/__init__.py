@@ -1,4 +1,4 @@
 # ui/__init__.py
-from .main_window import MainWindow
+from .main_window import XHSCrawlerApp, main
 
-__all__ = ['MainWindow']
+__all__ = ['XHSCrawlerApp', 'main']
