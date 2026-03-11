@@ -1,0 +1,27 @@
+[project]
+name = "xhs_crawler"
+version = "1.0.0"
+description = "小红书爬虫系统 - 基于Playwright的数据采集工具"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "playwright>=1.40.0",
+    "pymysql>=1.1.0",
+    "cryptography>=41.0.0",
+    "Pillow>=10.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
